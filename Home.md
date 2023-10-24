@@ -35,3 +35,7 @@ En mi caso aprovecho y utilizo Tailwind para practicar Tailwind.
 * Muchas gracias 🤓.
 
 ---
+
+Seguime en: [LinkedIn - maria-eugenia-costa](https://www.linkedin.com/in/maria-eugenia-costa/)
+
+---
